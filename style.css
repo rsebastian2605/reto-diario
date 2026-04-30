@@ -15,7 +15,7 @@ font-family:Arial, sans-serif;
 
 .phone{
 top:64%;
-left:8%;
+left:5%;
 width:84%;
 width:100vw;
 max-width:412px;
@@ -40,8 +40,8 @@ z-index:10;
 /* botones invisibles */
 .hit{
 position:absolute;
-left:8%;
-width:84%;
+left:9%;
+width:85%;
 height:54px;
 border:none;
 background:transparent;
@@ -50,10 +50,10 @@ z-index:20;
 }
 
 /* respuestas */
-.op1{ top:65%; }
-.op2{ top:71%; }
-.op3{ top:79%; }
-.op4{ top:87%; }
+.op1{ top:67%; }
+.op2{ top:72%; }
+.op3{ top:81%; }
+.op4{ top:89%; }
 
 /* siguiente */
 .next{
