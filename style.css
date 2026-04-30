@@ -9,54 +9,55 @@ background:#000;
 display:flex;
 justify-content:center;
 align-items:center;
-min-height:100vh;
-font-family:Arial, sans-serif;
+height:100vh;
 }
 
 .phone{
 top:64%;
-left:5%;
-width:84%;
+left:2%;
 width:100vw;
 max-width:412px;
 height:100vh;
 max-height:917px;
 position:relative;
 overflow:hidden;
-border-radius:0;
-background-image:url("pantalla.png");
-background-repeat:no-repeat;
-background-position:center top;
-background-size:100% 100%;
 }
 
-/* capa interactiva */
+/* imagen real */
+.fondo{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* capa botones encima */
 #app{
 position:absolute;
-inset:0;
-z-index:10;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:50;
 }
 
-/* botones invisibles */
 .hit{
 position:absolute;
-left:9%;
-width:85%;
-height:54px;
+left:8%;
+width:84%;
+height:52px;
+background:rgba(255,0,0,0.0);
 border:none;
-background:transparent;
-cursor:pointer;
-z-index:20;
+z-index:99;
 }
 
 /* respuestas */
-.op1{ top:67%; }
+.op1{ top:64%; }
 .op2{ top:72%; }
-.op3{ top:81%; }
-.op4{ top:89%; }
+.op3{ top:80%; }
+.op4{ top:88%; }
 
-/* siguiente */
 .next{
-top:94%;
-height:42px;
+top:95%;
+height:40px;
 }
