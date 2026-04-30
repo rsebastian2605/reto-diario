@@ -9,40 +9,54 @@ background:#000;
 display:flex;
 justify-content:center;
 align-items:center;
-height:100vh;
-font-family:Arial;
+min-height:100vh;
+font-family:Arial, sans-serif;
 }
 
 .phone{
-width:412px;
-height:917px;
+top:64%;
+left:8%;
+width:84%;
+width:100vw;
+max-width:412px;
+height:100vh;
+max-height:917px;
 position:relative;
-background:url("pantalla.png");
-background-size:cover;
-background-position:center;
 overflow:hidden;
-border-radius:35px;
+border-radius:0;
+background-image:url("pantalla.png");
+background-repeat:no-repeat;
+background-position:center top;
+background-size:100% 100%;
+}
+
+/* capa interactiva */
+#app{
+position:absolute;
+inset:0;
+z-index:10;
 }
 
 /* botones invisibles */
-button{
+.hit{
 position:absolute;
-left:35px;
-width:342px;
-height:58px;
+left:8%;
+width:84%;
+height:54px;
 border:none;
-border-radius:22px;
+background:transparent;
 cursor:pointer;
-background:rgba(255,255,255,0);
+z-index:20;
 }
 
-/* posiciones */
-.op1{ top:590px; }
-.op2{ top:660px; }
-.op3{ top:730px; }
-.op4{ top:800px; }
+/* respuestas */
+.op1{ top:64%; }
+.op2{ top:72%; }
+.op3{ top:80%; }
+.op4{ top:88%; }
 
+/* siguiente */
 .next{
-top:870px;
-background:rgba(255,255,255,0);
+top:94%;
+height:42px;
 }
