@@ -1,10 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;700;800&display=swap');
-
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Maven Pro',sans-serif;
 }
 
 body{
@@ -13,106 +10,39 @@ display:flex;
 justify-content:center;
 align-items:center;
 height:100vh;
+font-family:Arial;
 }
 
 .phone{
 width:412px;
 height:917px;
-background:#0F172A;
 position:relative;
+background:url("pantalla.png");
+background-size:cover;
+background-position:center;
 overflow:hidden;
-color:white;
 border-radius:35px;
 }
 
-/* TITULO */
-.title{
+/* botones invisibles */
+button{
 position:absolute;
-left:29px;
-top:70px;
-width:353px;
-height:31px;
-
-font-size:32px;
-font-weight:800;
-line-height:32px;
-text-align:center;
-}
-
-/* SUBTITULO */
-.sub{
-position:absolute;
-left:181px;
-top:144px;
-width:51px;
-height:24px;
-
-font-size:20px;
-font-weight:400;
-color:#FFFFFF;
-}
-
-/* CAJA PREGUNTA */
-.card{
-position:absolute;
-left:29px;
-top:200px;
-
-width:342px;
-height:362px;
-background:#182647;
-border-radius:30px;
-
-padding:30px 22px;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-font-size:24px;
-line-height:1.4;
-}
-
-/* RESPUESTAS */
-.option{
+left:35px;
 width:342px;
 height:58px;
 border:none;
 border-radius:22px;
-background:#13A5BB;
-color:white;
-font-size:22px;
-font-weight:700;
-position:absolute;
-left:29px;
 cursor:pointer;
+background:rgba(255,255,255,0);
 }
 
+/* posiciones */
 .op1{ top:590px; }
 .op2{ top:660px; }
 .op3{ top:730px; }
 .op4{ top:800px; }
 
-.correct{
-background:#3CE885;
-color:black;
-}
-
-.wrong{
-background:#ff5c5c;
-}
-
-/* SIGUIENTE */
 .next{
-position:absolute;
-left:29px;
 top:870px;
-
-width:342px;
-height:58px;
-border:none;
-border-radius:22px;
-background:linear-gradient(90deg,#64CFDE,#367078);
-color:white;
-font-size:22px;
-font-weight:700;
+background:rgba(255,255,255,0);
 }
