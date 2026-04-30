@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;700;800&display=swap');
 
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Maven Pro', sans-serif;
+font-family:'Maven Pro',sans-serif;
 }
 
 body{
@@ -19,83 +19,100 @@ height:100vh;
 width:412px;
 height:917px;
 background:#0F172A;
-border-radius:35px;
-padding:22px;
 position:relative;
 overflow:hidden;
 color:white;
-}
-
-.top{
-display:flex;
-align-items:center;
-gap:12px;
-margin-top:8px;
-margin-bottom:25px;
-}
-
-.icon{
-width:42px;
-height:42px;
-border-radius:14px;
-background:#13A5BB;
-display:flex;
-justify-content:center;
-align-items:center;
-font-size:22px;
-font-weight:bold;
-}
-
-.title{
-font-size:44px;
-font-weight:800;
-}
-
-.sub{
-text-align:center;
-font-size:30px;
-font-weight:700;
-margin-bottom:20px;
-}
-
-.card{
-background:#182647;
 border-radius:35px;
-padding:35px 22px;
-min-height:280px;
+}
+
+/* TITULO */
+.title{
+position:absolute;
+left:29px;
+top:70px;
+width:353px;
+height:31px;
+
+font-size:32px;
+font-weight:800;
+line-height:32px;
+text-align:center;
+}
+
+/* SUBTITULO */
+.sub{
+position:absolute;
+left:181px;
+top:144px;
+width:51px;
+height:24px;
+
+font-size:20px;
+font-weight:400;
+color:#FFFFFF;
+}
+
+/* CAJA PREGUNTA */
+.card{
+position:absolute;
+left:29px;
+top:200px;
+
+width:342px;
+height:362px;
+background:#182647;
+border-radius:30px;
+
+padding:30px 22px;
 display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
-font-size:26px;
+font-size:24px;
 line-height:1.4;
-margin-bottom:25px;
 }
 
+/* RESPUESTAS */
 .option{
+width:342px;
+height:58px;
+border:none;
+border-radius:22px;
 background:#13A5BB;
 color:white;
-font-size:24px;
-padding:18px;
-border:none;
-border-radius:28px;
-width:100%;
-margin-bottom:15px;
+font-size:22px;
+font-weight:700;
+position:absolute;
+left:29px;
 cursor:pointer;
 }
 
-.next{
-margin-top:10px;
-background:linear-gradient(90deg,#64CFDE,#367078);
-color:white;
-font-size:24px;
-padding:18px;
-border:none;
-border-radius:28px;
-width:100%;
-}
+.op1{ top:590px; }
+.op2{ top:660px; }
+.op3{ top:730px; }
+.op4{ top:800px; }
 
 .correct{
 background:#3CE885;
-color:#000;
+color:black;
+}
+
+.wrong{
+background:#ff5c5c;
+}
+
+/* SIGUIENTE */
+.next{
+position:absolute;
+left:29px;
+top:870px;
+
+width:342px;
+height:58px;
+border:none;
+border-radius:22px;
+background:linear-gradient(90deg,#64CFDE,#367078);
+color:white;
+font-size:22px;
+font-weight:700;
 }
