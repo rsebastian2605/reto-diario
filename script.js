@@ -1,51 +1,11 @@
-inicio();
+pregunta();
 
-function inicio(){
+function pregunta(){
 document.getElementById("app").innerHTML=`
-<h1>Reto Diario</h1>
-
-<div class="sub">2026<br><strong style="font-size:44px;">Marzo</strong></div>
-
-<div class="calendar">
-✔ 1/31 <br><br>
-Reto de asignaturas
+<div class="top">
+<div class="icon">←</div>
+<div class="title">Reto Diario</div>
 </div>
-
-<br>
-
-<button class="green" onclick="materias()">Completado, vuelve mañana</button>
-
-<div class="nav">
-<span>Inicio</span>
-<span>Materias</span>
-<span>Tareas</span>
-<span class="active">Retos</span>
-<span>Perfil</span>
-</div>
-`;
-}
-
-function materias(){
-document.getElementById("app").innerHTML=`
-<h2>Reto asignatura</h2>
-
-<button class="green">Completado</button>
-<button class="green">Completado</button>
-<button onclick="ingles()">Inglés</button>
-
-<div class="nav">
-<span>Inicio</span>
-<span>Materias</span>
-<span>Tareas</span>
-<span class="active">Retos</span>
-<span>Perfil</span>
-</div>
-`;
-}
-
-function ingles(){
-document.getElementById("app").innerHTML=`
-<h1>Reto Diario</h1>
 
 <div class="sub">Inglés</div>
 
@@ -54,42 +14,24 @@ document.getElementById("app").innerHTML=`
 “She ___ to school every day.”
 </div>
 
-<button onclick="respuesta(true)">goes</button>
-<button onclick="respuesta(false)">go</button>
-<button onclick="respuesta(false)">going</button>
-<button onclick="respuesta(false)">gone</button>
+<button class="option" onclick="respuesta(this,true)">goes</button>
+<button class="option" onclick="respuesta(this,false)">go</button>
+<button class="option" onclick="respuesta(this,false)">going</button>
+<button class="option" onclick="respuesta(this,false)">gone</button>
+
+<button class="next">Siguiente</button>
 `;
 }
 
-function respuesta(ok){
+function respuesta(btn,valor){
 
-if(ok){
-final();
+let botones=document.querySelectorAll(".option");
+
+botones.forEach(b=>b.disabled=true);
+
+if(valor){
+btn.classList.add("correct");
 }else{
-alert("Respuesta incorrecta");
+btn.style.background="#ff5a5a";
 }
-}
-
-function final(){
-document.getElementById("app").innerHTML=`
-<h2>Reto asignatura</h2>
-
-<button class="green">Completado</button>
-<button class="green">Completado</button>
-<button class="green">Completado</button>
-
-<div class="message">
-Felicidades, completaste el reto diario por asignaturas, sigue así
-</div>
-
-<button onclick="inicio()">Salir</button>
-
-<div class="nav">
-<span>Inicio</span>
-<span>Materias</span>
-<span>Tareas</span>
-<span class="active">Retos</span>
-<span>Perfil</span>
-</div>
-`;
 }
